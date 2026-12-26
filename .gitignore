@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook & Google Colab artifacts
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+jupyter_notebook_config.py
+.virtual_documents/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+conda/
+.conda/
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Dataset / large raw files (comment out if you want Dataset/Titles.xls tracked on GitHub)
+Dataset/
+*.xls
+*.xlsx
+*.csv
+*.parquet
+
+# Optional: exported charts / reports if generated locally
+# outputs/
+# *.png
