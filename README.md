@@ -143,14 +143,14 @@ Data Analytics Enthusiast | SQL • Python • Power BI • Excel
 ## Visualizations
 
 ### Data Quality & Missingness
-![Missing Values Summary Table](screenshots/missing-values-summary-table.png)
-![Percentage of Missing Values by Feature](screenshots/missing-values-by-feature.png)
+![Missing Values Summary Table](Screenshots/missing-values-summary-table.png)
+![Percentage of Missing Values by Feature](Screenshots/missing-values-by-feature.png)
 
 ### Catalog & Release Trends
-![Distribution of Age Certifications Across Catalog](screenshots/age-certification-distribution.png)
-![Content Release Growth Trend (1980 - 2022)](screenshots/content-release-growth-trend.png)
+![Distribution of Age Certifications Across Catalog](Screenshots/age-certification-distribution.png)
+![Content Release Growth Trend (1980 - 2022)](Screenshots/content-release-growth-trend.png)
 
 ### Ratings, Popularity & Genres
-![IMDb Rating Score Distribution](screenshots/imdb-rating-score-distribution.png)
-![Correlation: TMDb Popularity vs IMDb Rating Score](screenshots/tmdb-popularity-vs-imdb-score.png)
-![Average IMDb Rating Across Top 10 Genres](screenshots/top-10-genres-avg-imdb.png)
+![IMDb Rating Score Distribution](Screenshots/imdb-rating-score-distribution.png)
+![Correlation: TMDb Popularity vs IMDb Rating Score](Screenshots/tmdb-popularity-vs-imdb-score.png)
+![Average IMDb Rating Across Top 10 Genres](Screenshots/top-10-genres-avg-imdb.png)
