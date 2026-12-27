@@ -30,11 +30,13 @@ This project addresses that problem by building a reproducible `pandas`-based wr
 
 ## Dataset Description
 
-This project uses one tabular dataset file (`Titles.xls`, loaded in the notebook via `pd.read_excel('Titles.xls')`) containing **9,871 rows** and **15 columns** prior to deduplication and feature engineering.
+This project uses one Excel dataset (`Dataset/Titles.xlsx`), containing **9,871 rows** and **15 columns** before duplicate removal and feature engineering.
+
+The dataset is loaded using `pd.read_excel('Dataset/Titles.xlsx')`.
 
 | Dataset | Description |
 |---------|-------------|
-| Titles.xls | Contains 9,871 catalog records with `id`, `title`, `type`, `description`, `release_year`, `age_certification`, `runtime`, `genres`, `production_countries`, `seasons`, `imdb_id`, `imdb_score`, `imdb_votes`, `tmdb_popularity`, and `tmdb_score`. |
+| Titles.xlsx | Contains 9,871 catalog records with `id`, `title`, `type`, `description`, `release_year`, `age_certification`, `runtime`, `genres`, `production_countries`, `seasons`, `imdb_id`, `imdb_score`, `imdb_votes`, `tmdb_popularity`, and `tmdb_score`. |
 
 ### Dataset Schema & Missingness
 
@@ -62,7 +64,7 @@ Before cleaning, eight features contained missing values:
 
 ## Data Preparation & Transformation
 
-The notebook loads `Titles.xls` (`9,871` rows × `15` columns) into `df_raw` and applies a structured wrangling pipeline to produce `df_clean` (`9,868` rows × `22` columns).
+The notebook loads `Titles.xlsx` (`9,871` rows × `15` columns) into `df_raw` and applies a structured wrangling pipeline to produce `df_clean` (`9,868` rows × `22` columns).
 
 The data preparation process focused on:
 
@@ -110,7 +112,7 @@ After wrangling, records are organized across identifiers, metadata, and enginee
 
 The Jupyter notebook is structured into sequential EDA and wrangling cells:
 
-1. **Import Libraries & Dataset Loading:** Configures `pandas`/`seaborn` display styles, loads `Titles.xls`, and inspects `head()`, `shape`, `info()`, duplicates, and missingness.
+1. **Import Libraries & Dataset Loading:** Configures `pandas`/`seaborn` display styles, loads `Titles.xlsx`, and inspects `head()`, `shape`, `info()`, duplicates, and missingness.
 2. **Understanding Your Variables:** Lists columns, computes numerical summary statistics (`describe().T`), documents variable definitions, and prints unique value counts.
 3. **Data Wrangling:** Deduplicates records, parses list columns, creates `age_certification_clean`, extracts primary genre/country, and imputes IMDb/TMDb scores.
 4. **Data Visualization & Storytelling:** Generates Chart 1 (Content Type Distribution) and Chart 2 (Age Certifications) with chart-level rationale, insights, and business impact notes.
@@ -120,7 +122,7 @@ The Jupyter notebook is structured into sequential EDA and wrangling cells:
 - **Movie-Heavy Catalog:** Movies account for roughly **86.2%** of the catalog versus **13.8%** for TV shows, supporting catalog breadth at lower licensing cost but potentially increasing subscriber churn risk compared to multi-season series.
 - **Structural & Legacy Nulls:** `seasons` missingness (**86.25%**) reflects movie records, while `age_certification` missingness (**65.72%**) points to legacy/unrated titles that can weaken parental controls and family recommendations.
 - **Skewed Engagement:** `imdb_votes` (median `462.5` vs. mean `8,533.6`) and `tmdb_popularity` (max `1,437.906`) show strong long-tail concentration around a small set of breakout titles.
-- **Data Hygiene Note:** The notebook calls `pd.read_excel('Titles.xls')` on a `.xls`-named file; if a standard XLS parser is needed in another environment, switch to `pd.read_excel(...)`.
+- **Data Hygiene Note:** The notebook calls `pd.read_excel('Dataset/Titles.xlsx')` on a `.xls`-named file; if a standard XLS parser is needed in another environment, switch to `pd.read_excel(...)`.
 
 ## Notebook Outputs & Visuals
 
@@ -130,9 +132,9 @@ The Jupyter notebook is structured into sequential EDA and wrangling cells:
 
 ## How to Use This Project
 
-1. Download or clone this repository and place `Titles.xls` in the notebook working directory.
+1. Download or clone this repository and place `Titles.xlsx` in the notebook working directory.
 2. Open the notebook in **Jupyter Notebook**, **JupyterLab**, or **VS Code** with `pandas`, `numpy`, `matplotlib`, `seaborn`, and `scipy` installed.
-3. Verify the file loader (`pd.read_excel('Titles.xls')` vs. `pd.read_excel(...)`) matches your local file format.
+3. Verify the file loader (`pd.read_excel('Titles.xlsx')` vs. `pd.read_excel(...)`) matches your local file format.
 4. Run all cells top-to-bottom to reproduce the cleaning summary, wrangled DataFrame (`9,868` × `22`), and charts.
 
 ## Author
